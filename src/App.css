@@ -1,0 +1,63 @@
+/* Base settings */
+#root {
+  min-height: 100vh;
+}
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background-color: #f8f9fa; /* Neutral background */
+}
+
+/* 1. MACROTEK HOME THEME (Purple) */
+.macrotek-gradient {
+  min-height: 100vh;
+  /* Deep Purple -> Lighter Purple -> Hint of Gold */
+  background: linear-gradient(135deg, #2e003e 0%, #662d91 60%, #ffd700 100%);
+  color: white;
+}
+
+/* 2. COFFEE SHOP THEME (Brown) */
+.coffee-theme {
+  min-height: 100vh;
+  /* Dark Roast -> Medium Roast -> Cream */
+  background: linear-gradient(135deg, #3e2723 0%, #795548 50%, #d7ccc8 100%);
+  color: #fff;
+}
+
+/* 3. SHARED COMPONENT STYLES */
+.hover-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  background-color: rgba(255, 255, 255, 0.95);
+}
+
+.hover-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+.icon-large {
+  font-size: 3rem;
+  color: #662d91; 
+}
+
+.retail-theme {
+  min-height: 100vh;
+  background-color: #ffffff;
+  color: #333;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; /* Clean, modern font */
+}
+
+.retail-theme .text-danger {
+  color: #d32f2f !important; /* A professional, deep red */
+}
+
+.retail-theme .btn-danger {
+  background-color: #d32f2f;
+  border-color: #d32f2f;
+}
+
+.retail-theme .btn-danger:hover {
+  background-color: #b71c1c; /* Darker red on hover */
+}
